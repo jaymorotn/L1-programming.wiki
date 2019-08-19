@@ -3,6 +3,7 @@ You have to dodge the traffic while crossing the road aiming to make it to the o
 
 how it plays
 
+
 controls
 arrow keys: up, down, left, right press each one for each direction
 
